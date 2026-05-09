@@ -3,6 +3,4 @@ dist/
 .env
 .DS_Store
 .vscode/
-/public/
 *.log
-package-lock.json
