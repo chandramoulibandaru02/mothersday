@@ -7,7 +7,7 @@ import confetti from 'canvas-confetti';
 const images = [
   'WhatsApp Image 2026-05-09 at 8.31.15 PM.jpeg',
   'WhatsApp Image 2026-05-09 at 8.31.16 PM.jpeg',
-  'WhatsApp Image 2026-05-09 at 8.31.17 PM.jpeg',
+  'WhatsApp Image 2026-05-09 at 8.42.24 PM.jpeg',
   'WhatsApp Image 2026-05-09 at 8.31.18 PM.jpeg',
 ];
 
